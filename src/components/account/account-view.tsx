@@ -1274,7 +1274,7 @@ export function AccountView() {
                     Have a question regarding batch freshness, an active courier shipment, or bulk orders? Chat directly with our fulfilment lead on WhatsApp.
                   </p>
                   <a
-                    href="https://wa.me/919876543210?text=Hi%20Good%20Fills,%20I%20have%20an%20inquiry%20regarding%20my%20account/orders"
+                    href="https://wa.me/919742068899?text=Hi%20Good%20Fills,%20I%20have%20an%20inquiry%20regarding%20my%20account/orders"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={styles.whatsappBtn}
@@ -1286,8 +1286,8 @@ export function AccountView() {
                 <div className={styles.supportCard}>
                   <h3 className={styles.supportTitle}>Mill &amp; Dispatch Desk</h3>
                   <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: '1.6', marginBottom: '16px' }}>
-                    <div><strong>Phone:</strong> +91 98765 43210</div>
-                    <div><strong>Email:</strong> care@thegoodfills.com</div>
+                    <div><strong>Phone:</strong> +91 97420 68899</div>
+                    <div><strong>Email:</strong> goodfillsproducts@gmail.com</div>
                     <div style={{ marginTop: '10px' }}>
                       <strong>Fulfilment Hours:</strong><br />
                       Monday to Saturday: 8:00 AM – 7:00 PM IST

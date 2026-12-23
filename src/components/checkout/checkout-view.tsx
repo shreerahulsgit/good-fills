@@ -281,7 +281,7 @@ export function CheckoutView() {
       msg += `💰 Products Total: ₹${subtotal}\n\n`;
     }
 
-    msg += `⚡ *Same-Day Delivery Notice:* I understand that Porter / Uber delivery charges apply & vary based on live distance from your Indiranagar kitchen. Please confirm the delivery fare and dispatch availability. Thank you!`;
+    msg += `⚡ *Same-Day Delivery Notice:* I understand that Porter / Uber delivery charges apply & vary based on live distance from your Jayanagar kitchen. Please confirm the delivery fare and dispatch availability. Thank you!`;
 
     return `https://wa.me/91${atelierPhone}?text=${encodeURIComponent(msg)}`;
   };
@@ -1074,7 +1074,7 @@ export function CheckoutView() {
                           </div>
                         </div>
                         <p className={styles.deliveryDesc}>
-                          Need it urgently today? Dispatched directly from our Indiranagar kitchen. <strong>Delivery charges apply &amp; vary based on your live distance</strong> via Porter or Uber.
+                          Need it urgently today? Dispatched directly from our Jayanagar kitchen. <strong>Delivery charges apply &amp; vary based on your live distance</strong> via Porter or Uber.
                         </p>
                       </div>
                     </div>
@@ -1211,7 +1211,7 @@ export function CheckoutView() {
                     </div>
                     <p className={styles.recapText}>
                       {deliveryMethod === 'porter'
-                        ? 'Dispatched today from Indiranagar kitchen • Delivery fee paid on WhatsApp / at actuals'
+                        ? 'Dispatched today from Jayanagar kitchen • Delivery fee paid on WhatsApp / at actuals'
                         : `${totalWeightGrams}g package weight • ${formatCurrency(shipping.shippingCost)} • Estimated delivery in 2–4 business days`}
                     </p>
                   </div>

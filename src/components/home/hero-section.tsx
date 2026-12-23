@@ -49,7 +49,7 @@ export function HeroSection() {
             animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.85, ease: luxuryEase, delay: 0.46 }}
           >
-            Homemade food, nutrition, skincare and bath products prepared with care and made to order.
+            Small-batch homemade food products, traditional baby nutrition, skincare and bath essentials made to order in Bengaluru.
           </motion.p>
 
           <motion.div 

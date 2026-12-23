@@ -582,7 +582,7 @@ export function ContactView() {
                   </div>
                   <div className={styles.detailContent}>
                     <span className={styles.detailLabel}>Atelier Hearth</span>
-                    <span className={styles.detailValue}>Bengaluru, Karnataka 560041, India</span>
+                    <span className={styles.detailValue}>#61, KR Road, 7th Block, Jayanagar, Bengaluru, Karnataka 560070, India</span>
                   </div>
                 </motion.li>
 
